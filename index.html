@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Henry Entregas</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 420px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .logo {
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+            margin-top: 40px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 18px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            background: #111827;
+            color: white;
+        }
+
+        button:hover {
+            opacity: 0.9;
+        }
+
+        .register {
+            text-align: center;
+            margin-top: 20px;
+            color: #555;
+        }
+
+        .register a {
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .welcome {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .menu-button {
+            margin-top: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LOGIN -->
+    <div id="loginScreen">
+
+        <div class="logo">
+            🚚 Henry Entregas
+        </div>
+
+        <div class="subtitle">
+            Entregas rápidas e simples
+        </div>
+
+        <div class="card">
+
+            <label for="email">
+                E-mail
+            </label>
+
+            <input
+                id="email"
+                type="email"
+                placeholder="Digite seu e-mail"
+            >
+
+            <label for="password">
+                Senha
+            </label>
+
+            <input
+                id="password"
+                type="password"
+                placeholder="Digite sua senha"
+            >
+
+            <button onclick="entrar()">
+                ENTRAR
+            </button>
+
+            <div class="register">
+                Ainda não tem conta?
+                <br><br>
+                <a onclick="mostrarCadastro()">
+                    CADASTRE-SE
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CADASTRO -->
+    <div id="registerScreen" class="hidden">
+
+        <div class="logo">
+            🚚 Henry Entregas
+        </div>
+
+        <div class="subtitle">
+            Criar nova conta
+        </div>
+
+        <div class="card">
+
+            <label for="name">
+                Nome
+            </label>
+
+            <input
+                id="name"
+                type="text"
+                placeholder="Seu nome"
+            >
+
+            <label for="phone">
+                Telefone
+            </label>
+
+            <input
+                id="phone"
+                type="text"
+                placeholder="Seu telefone"
+            >
+
+            <label for="registerEmail">
+                E-mail
+            </label>
+
+            <input
+                id="registerEmail"
+                type="email"
+                placeholder="Seu e-mail"
